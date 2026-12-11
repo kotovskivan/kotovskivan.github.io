@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kotovskivan.github.io/sitemap.xml
+Sitemap: https://kotovskivan.github.io/sitemap-root.xml
+Sitemap: https://kotovskivan.github.io/NFSOwnMusic/sitemap.xml
+Sitemap: https://kotovskivan.github.io/UnboundSoundtrack/sitemap.xml
+Sitemap: https://kotovskivan.github.io/HeatSoundtrack/sitemap.xml
+Sitemap: https://kotovskivan.github.io/HotPursuitSoundtrack/sitemap.xml
+Sitemap: https://kotovskivan.github.io/MarstekTray-Unofficial/sitemap.xml
